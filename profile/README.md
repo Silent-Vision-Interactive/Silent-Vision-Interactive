@@ -1,12 +1,59 @@
-## Hi there 👋
+# Silent Vision Interactive
 
-<!--
+**One Big Vision. Living Worlds. Endless Stories.**
 
-**Here are some ideas to get you started:**
+Welcome to the official GitHub organization of Silent Vision Interactive.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+We are an independent game development studio focused on creating immersive multiplayer experiences, persistent virtual worlds, and meaningful player-driven stories.
+
+## Our Vision
+
+We believe games should be more than entertainment. They should be living worlds where players can create their own stories, build communities, and shape the future of their universe.
+
+Our passion for game development, innovative technology, and immersive storytelling drives everything we create.
+
+## Our Projects
+
+### RAIZEN
+
+*Currently in early development.*
+
+RAIZEN is an original, anime-inspired MMORPG focused on immersive roleplay, dynamic combat, character progression, and a persistent, player-driven world.
+
+- Immersive multiplayer roleplay
+- Dynamic combat and progression systems
+- Player-driven societies and politics
+- Persistent worlds and evolving narratives
+- Multilingual communities
+- Custom gameplay systems and technologies
+
+RAIZEN is the beginning of a much larger vision.
+
+## Our Focus
+
+- Game Design & Development
+- MMORPG & Multiplayer Technologies
+- Artificial Intelligence & Automation
+- World Building & Storytelling
+- Backend & Server Infrastructure
+- User Interface & Experience Design
+- Community-Driven Experiences
+
+## Development
+
+This GitHub organization serves as the central development environment for our projects, internal tools, technical infrastructure, and collaborative workflows.
+
+Most of our repositories are private during active development.
+
+## Connect With Us
+
+- **Website:** [silentvision.games](https://silentvision.games)
+- **RAIZEN Instagram:** [@raizen.rp](https://www.instagram.com/raizen.rp/)
+
+---
+
+**Silent Vision Interactive**
+
+*We don't just create games. We create worlds.*
+
+© 2026 Silent Vision Interactive. All rights reserved.
